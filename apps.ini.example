@@ -1,0 +1,14 @@
+# pwa-badge: web apps added to (or replacing) the built-in list.
+# Copied to ~/.config/pwa-badge/apps.ini by install.sh. Read again when it changes.
+#
+# [Title]            any title; a title of the built-in list replaces that entry
+# name = words       a PWA whose name (as in the app menu) contains these words, case-insensitive
+# hosts = h1 h2      hosts of the sites whose notifications go to that PWA; a subdomain
+#                    or a proxy suffix (h1.proxy.example) also matches
+#
+# Built-in: Microsoft Teams, Outlook, Gmail, Google Chat, Google Calendar, Slack, Discord,
+# WhatsApp, Messenger, Telegram, Proton Mail, Element.
+
+# [GitLab]
+# name = gitlab
+# hosts = gitlab.com

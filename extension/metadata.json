@@ -1,0 +1,6 @@
+{
+  "uuid": "pwa-badge@pwa-badge",
+  "name": "pwa-badge focus",
+  "description": "Tells pwa-badge which window has the focus, on X11 and Wayland, so that it clears the badge of a web app when you open it. Only the class and app id of the focused window are given, never its title.",
+  "shell-version": ["45", "46", "47", "48", "49"]
+}
