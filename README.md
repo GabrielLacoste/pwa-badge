@@ -67,7 +67,8 @@ listen to the notifications the same way: pwa-badge needs no more rights than yo
 ./install.sh
 ```
 
-It installs `~/.local/bin/pwa-badge` and a systemd user service that starts with the
+It installs `~/.local/bin/pwa-badge` (its code, the `pwa_badge` package, in
+`~/.local/lib/pwa-badge`) and a systemd user service that starts with the
 graphical session, then starts it. On GNOME, it also installs and enables the pwa-badge
 GNOME Shell extension (see [Wayland](#wayland)). GNOME Shell loads a new extension only when
 it starts: after the first install, log out and in once (on X11, Alt+F2, `r`, Enter is

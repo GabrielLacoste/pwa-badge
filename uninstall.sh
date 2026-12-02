@@ -3,6 +3,7 @@
 set -euo pipefail
 systemctl --user disable --now pwa-badge.service 2>/dev/null || true
 rm -f "${HOME}/.local/bin/pwa-badge" "${HOME}/.config/systemd/user/pwa-badge.service"
+rm -rf "${HOME}/.local/lib/pwa-badge"
 systemctl --user daemon-reload
 uuid="pwa-badge@pwa-badge"
 if command -v gnome-extensions >/dev/null; then

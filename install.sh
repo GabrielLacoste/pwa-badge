@@ -17,6 +17,10 @@ if ! python3 -c 'import PIL' 2>/dev/null; then
   echo "Optional: python3-pil (Fedora: python3-pillow) for the letters of 'pwa-badge label --letter'"
 fi
 
+# The pwa_badge package, copied again from scratch: no module left from an older version
+lib_dir="${HOME}/.local/lib/pwa-badge"
+rm -rf "${lib_dir}"
+install -Dm644 -t "${lib_dir}/pwa_badge" pwa_badge/*.py
 install -Dm755 pwa-badge.py "${HOME}/.local/bin/pwa-badge"
 install -Dm644 pwa-badge.service "${HOME}/.config/systemd/user/pwa-badge.service"
 if [[ ! -e "${HOME}/.config/pwa-badge/apps.ini" ]]; then
